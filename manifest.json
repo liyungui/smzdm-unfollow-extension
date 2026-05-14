@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "什么值得买 一键取消关注",
+  "version": "1.0.0",
+  "description": "在什么值得买关注列表页面添加一键取消按钮，批量取消关注。",
+  "permissions": [
+    "activeTab"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["https://zhiyou.smzdm.com/guanzhu/daren/*"],
+      "js": ["content.js"],
+      "css": ["content.css"]
+    }
+  ]
+}
